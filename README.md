@@ -1,3 +1,11 @@
+<div align="center">
+  <img
+    src="assets/header.gif"
+    width="100%"
+    alt="Cyberpunk Pixel Art Header"
+  />
+</div>
+
 # Hi there, I'm Saksham Jaiswal
 
 ### Full-Stack Developer building towards AI/ML & Agentic AI systems
